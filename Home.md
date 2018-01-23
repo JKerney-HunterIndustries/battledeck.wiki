@@ -1,0 +1,37 @@
+# Summary
+Battledeck an easy to use program for usinging images as slides for "[Powerpoint Karaoke](https://en.wikipedia.org/wiki/PowerPoint_Karaoke)". You **_MUST_** have a directory of your own images since no images are provided.
+
+# Installation
+`npm i -g battledeck`
+
+
+# Running the slide deck.
+In directory with images type:
+
+`battledeck`
+
+## Other Examples:
+To specify a different image directory:
+`battledeck ./images`
+`battledeck --path ./images`
+`battledeck -p ./images`
+
+To get help:
+`battledeck --help`
+`battledeck -?`
+
+# Using the Application in the Browser
+## Automatic slide rotation
+Slides advance every 20 seconds
+
+## Keyboard Interactions
+### Spacebar 
+* Start
+* Advance Slide
+* Reshuffles slide deck
+
+### Esc
+* End Presentation
+
+# Miscellaneous
+[[Configuration]]
