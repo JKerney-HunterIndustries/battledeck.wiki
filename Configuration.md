@@ -5,6 +5,7 @@ To show configuration click the "Show Configuration" link.
 This will show a configuration form:
 ![The configuration form shows under everything else.](https://github.com/JKerney-HunterIndustries/battledeck/blob/master/documentationImages/Configuration-Battledeck.png)
 
-The form takes a time delay in seconds. The default is 20 and the minimum is 1. If you enter a non valid input, 20 is assumed.
-
-You can choose to hide the form again but this is not necessary.
+## Specifics
+* [[Changing Slide Interval Time | SlideTiming]]
+* [[Showing or Hiding Slide Countdown Timer| SlideTimer]]
+* [[Configuring the maximum presentation length | PresentationLength]]
