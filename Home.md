@@ -1,6 +1,8 @@
 # Summary
 Battledeck an easy to use program to allow for hosting improvisational present ions also known as "[Powerpoint Karaoke](https://en.wikipedia.org/wiki/PowerPoint_Karaoke)". You **_MUST_** have a directory of your own images since no images are provided.
 
+By default, slides auto advance every 20 seconds until you hit the `Esc` key. You can change these settings by following [[these| Configuration]] instructions.
+
 # Installation
 `npm i -g battledeck`
 
