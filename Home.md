@@ -1,5 +1,5 @@
 # Summary
-Battledeck an easy to use program for usinging images as slides for "[Powerpoint Karaoke](https://en.wikipedia.org/wiki/PowerPoint_Karaoke)". You **_MUST_** have a directory of your own images since no images are provided.
+Battledeck an easy to use program to allow for hosting improvisational present ions also known as "[Powerpoint Karaoke](https://en.wikipedia.org/wiki/PowerPoint_Karaoke)". You **_MUST_** have a directory of your own images since no images are provided.
 
 # Installation
 `npm i -g battledeck`
