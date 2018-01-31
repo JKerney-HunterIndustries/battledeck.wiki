@@ -3,6 +3,8 @@ Battledeck an easy to use program to allow for hosting improvisational present i
 
 By default, slides auto advance every 20 seconds until you hit the `Esc` key. You can change these settings by following [[these| Configuration]] instructions.
 
+[[Why I would want to use this application.|why]]
+
 # Installation
 `npm i -g battledeck`
 
