@@ -37,4 +37,4 @@ Slides advance every 20 seconds
 ### Esc
 * End Presentation
 
-# [How to change configuration](./Configuration.md)
+# [[How to change configuration|./Configuration.md]
