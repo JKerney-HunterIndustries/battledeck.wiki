@@ -1,5 +1,5 @@
-[Current](./home)
+[Current](home)
 
-[Before version 1.11.0](./pre/home)
+[Before version 1.11.0](home_pre)
 
-[Version 1.11.x (current)](./v1_11/home)
+[Version 1.11.x (current)](home)
