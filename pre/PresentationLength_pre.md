@@ -6,4 +6,4 @@ To enable a presentation length limit, check the check-box labeled "Maxim presen
 
 It is worth noting that you can still end a presentation by hitting the `Esc` key.
 
-![Use the checkbox to enable and then change the value in "Maxim presentation length (slide count:)"](./img/MaxSlideCount-Battledeck.png)
+![Use the checkbox to enable and then change the value in "Maxim presentation length (slide count:)"](./img/MaxSlideCount-Battledeck_pre.png)

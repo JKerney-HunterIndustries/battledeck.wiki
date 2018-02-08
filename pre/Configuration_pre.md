@@ -1,9 +1,9 @@
 # Configuration
 To show configuration click the "Show Configuration" link.
-![Configuration Link is the Bottom Link](./img/ShowConfig-Battledeck.png)
+![Configuration Link is the Bottom Link](./img/ShowConfig-Battledeck_pre.png)
 
 This will show a configuration form:
-![The configuration form shows under everything else.](./img/Configuration-Battledeck.png)
+![The configuration form shows under everything else.](./img/Configuration-Battledeck_pre.png)
 
 ## Specifics
 * [Changing Slide Interval Time](SlideTiming_pre)
