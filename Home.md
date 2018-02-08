@@ -37,4 +37,4 @@ Slides advance every 20 seconds
 ### Esc
 * End Presentation
 
-# [How to change configuration](https://github.com/JKerney-HunterIndustries/battledeck/wiki/Configuration)
+# [How to change configuration](Configuration)
