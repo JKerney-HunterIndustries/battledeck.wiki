@@ -8,9 +8,9 @@ To enable a presentation length limit, check the check-box labeled "Change the p
 
 It is worth noting that once a limit is set you can still end a presentation by hitting the `Esc` key.
 
-![some text here](.\img\PresentationLength-Battledeck.png)
+![some text here](./img\PresentationLength-Battledeck.png)
 
-![once clicked a new menu shows](.\img\PresentationLengthMenus-Battledeck.png)
+![once clicked a new menu shows](./img\PresentationLengthMenus-Battledeck.png)
 
 ## Explanation of options
 * [No Limit](NoLimit)
