@@ -6,6 +6,6 @@ This will show a configuration form:
 ![The configuration form shows under everything else.](./img/Configuration-Battledeck.png)
 
 ## Specifics
-* [Changing Slide Interval Time](https://github.com/JKerney-HunterIndustries/battledeck/wiki/SlideTiming.md)
-* [Showing or Hiding Slide Countdown Timer](https://github.com/JKerney-HunterIndustries/battledeck/wiki/SlideTimer.md)
-* [Configuring the maximum presentation length](https://github.com/JKerney-HunterIndustries/battledeck/wiki/PresentationLength.md)
+* [Changing Slide Interval Time](https://github.com/JKerney-HunterIndustries/battledeck/wiki/SlideTiming)
+* [Showing or Hiding Slide Countdown Timer](https://github.com/JKerney-HunterIndustries/battledeck/wiki/SlideTimer)
+* [Configuring the maximum presentation length](https://github.com/JKerney-HunterIndustries/battledeck/wiki/PresentationLength)
